@@ -12,7 +12,7 @@ App Storeで累計約8,500ダウンロード（2026年12月18日時点）
 - **交換機能の設計:** アカウント登録やチャットなしで交換できるように、通常の進行は端末に保存し、交換に必要なデータのみをサーバーで扱う構成にしました（Cloudflare Workers / D1）。
 - **公開後の開発:** 変更を小さな PR に分けて検証し、TestFlight で動作を確認してから配信しています。
 
-[App Store](https://apps.apple.com/us/app/squish-lab-squishy-toy-asmr/id6819909042) · [サポートページ](https://cann10.github.io/squishlab-site/)  
+[App Store](https://apps.apple.com/us/app/squish-lab-squishy-toy-asmr/id6819909042) · [サポートページ](https://cann10.github.io/squishlab-site/) · [交換機能の設計](docs/squish-lab.md)  
 アプリのソースコードは非公開です。
 
 ## StateInk — 状態遷移図を実行・検証する Web アプリ
