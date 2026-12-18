@@ -1,58 +1,28 @@
 # Cann10
 
-身近な不便や、学習中に感じた課題を題材にソフトウェアを制作しています。
-Web のプロトタイプ、iOS アプリ、Windows 向けツールを通じて、画面・処理・データの設計を学んでいます。
+個人開発で、iPhone アプリの企画・実装から App Store での公開、公開後のアップデートまで取り組んでいます。
 
-## 制作物
+## SQUISH LAB — 公開・運営中の iPhone アプリ
 
-### SQUISH LAB
+指で押した場所がへこんで、離すとゆっくり戻るスクイーズの感触を再現するアプリです。個人で開発・公開し、広告とアプリ内課金を導入して収益化しています。
 
-スクイーズを指で押したときの「へこんで、ゆっくり戻る」触感を再現する iOS アプリです。App Store で配信しています（ソースは非公開）。
+- **触感の実装:** 低反発の動きを2層の粘弾性モデルで再現し、押す動きに合わせて音と振動を変えています（Unity 6 / C# / HLSL / Core Haptics）。
+- **交換機能の設計:** アカウント登録やチャットなしで交換できるように、通常の進行は端末に保存し、交換に必要なデータのみをサーバーで扱う構成にしました（Cloudflare Workers / D1）。
+- **公開後の開発:** 変更を小さな PR に分けて検証し、TestFlight で動作を確認してから配信しています。
 
-- **技術:** Unity 6 / C# / HLSL / Core Haptics / Cloudflare Workers + D1
-- **実装:** 低反発の動きを 2 層の粘弾性モデルで自作、触覚フィードバック、ユーザー同士のシール交換（サーバー）、9 言語対応
-- **進め方:** 小さな PR に分けてテストしてからマージし、TestFlight で実機確認
+[App Store](https://apps.apple.com/us/app/squish-lab-squishy-toy-asmr/id6819909042) · [サポートページ](https://cann10.github.io/squishlab-site/)  
+アプリのソースコードは非公開です。
 
-### [StateInk](https://github.com/Cann10/StateInk)
+## StateInk — 状態遷移図を実行・検証する Web アプリ
 
-状態遷移図を編集・実行し、行き止まりや到達できない状態を確認する Web ツールです。
+授業で描いた状態遷移図を手作業で追うのが大変だったことから、図を動かし、どの操作で行き止まりになるか確かめられるツールを作りました。解析を画面から分離し、幅優先探索で問題までの最短操作列を出します。写真から読み取った図は、自動確定せず、人が確認・修正してから取り込みます。
 
-- **技術:** TypeScript / React / Python / FastAPI / OpenCV
-- **実装:** 状態のシミュレーション、グラフ解析、BFS による問題状態までの最短操作列の生成
-- **設計:** 解析処理を UI から分離。画像認識の結果は人が確認・修正してから取り込む構成
+[デモを試す](https://state-ink.vercel.app/) · [公開コード・設計・テスト](https://github.com/Cann10/StateInk)
 
-### [sonotoki — そのとき](https://github.com/Cann10/sonotoki)
+デモは「サンプルを試す」→「問題を再現」→「この候補を追加」の順です。自動販売機の「売り切れ」で止まる問題と、修正後に「待機」へ戻れることを確認できます。
 
-「帰宅したとき」「お店に着いたとき」など、状況に合わせてメモを表示する体験を検証した Web プロトタイプです。
+## その他の制作物
 
-- **技術:** TypeScript / React / Vite / Vitest
-- **実装:** 日本語のルールベース解析、場所の登録、状況のシミュレーション
-- **設計:** 文章の解釈・通知条件への変換・条件判定を分離し、画面とは独立してテストできる構成
-- **状況:** Web プロトタイプとして開発終了
-
-### [WebClassNotifier](https://github.com/Cann10/WebClassNotifier)
-
-WebClass の未読メッセージ件数を定期確認し、増加時に通知する Windows 向けツールです。
-
-- **技術:** C++ / Qt 6 / CMake / SQLite
-- **実装:** ログインとセッション管理、定期取得、前回値との比較、Windows・Discord 通知
-- **設計:** UI・通信・設定保存・通知の役割を分離
-
-### [mail-ledger-ios](https://github.com/Cann10/mail-ledger-ios)
-
-カードの請求メールを読み取り、手元で記録する SwiftUI のサンプルです。
-
-- **技術:** Swift / SwiftUI / SwiftData / Gmail API（読み取り専用）/ XCTest
-- **設計:** 読み取った内容は保存前に人が確認。認証情報は Keychain に保存
-
-## 制作で扱っている技術
-
-| 分野 | 言語・ツール |
-| --- | --- |
-| Web | TypeScript, React, Vite |
-| バックエンド・画像処理 | Python, FastAPI, OpenCV, Cloudflare Workers + D1 |
-| iOS・ゲーム | Swift, SwiftUI, Unity, C# |
-| デスクトップ | C++, Qt 6, CMake, SQLite |
-| 検証 | Vitest, pytest, Playwright, XCTest, GitHub Actions |
-
-各リポジトリの README に、実装範囲・起動方法・制約をまとめています。
+- [WebClassNotifier](https://github.com/Cann10/WebClassNotifier) — WebClass の未読件数の増加を Windows と Discord に通知するツール（C++ / Qt 6 / SQLite）。
+- [mail-ledger-ios](https://github.com/Cann10/mail-ledger-ios) — 読み取り専用の Gmail 連携と、保存前の確認フローを備えた SwiftUI サンプル。
+- [sonotoki（そのとき）](https://github.com/Cann10/sonotoki) — 帰宅などの状況に応じたメモ表示を、画面上のシミュレーションで検証した Web プロトタイプ。
