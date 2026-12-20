@@ -47,3 +47,17 @@ AIが「実装できた」と報告しても、動作を確認できていない
 - [WebClassNotifier](https://github.com/Cann10/WebClassNotifier) — WebClass の未読件数の増加を Windows と Discord に通知するツール（C++ / Qt 6 / SQLite）。
 - [mail-ledger-ios](https://github.com/Cann10/mail-ledger-ios) — 読み取り専用の Gmail 連携と、保存前の確認フローを備えた SwiftUI サンプル。
 - [sonotoki（そのとき）](https://github.com/Cann10/sonotoki) — 帰宅などの状況に応じたメモ表示を、画面上のシミュレーションで検証した Web プロトタイプ。
+
+## 公開コードの検証記録（2026年12月21日確認）
+
+公開リポジトリでは、コードの説明だけでなく、自動検証の実行結果も確認できます。
+
+| 制作物 | GitHub Actions の実行記録 |
+| --- | --- |
+| RunTheClaim | [Node.js 22 / 24、単体テスト・npm梱包・ブラウザデモ](https://github.com/Cann10/RunTheClaim/actions/runs/50662699600) |
+| StateInk | [フロントエンドのE2E・Pythonのテスト・実際の日本語／英語OCR](https://github.com/Cann10/StateInk/actions/runs/50247381336) |
+| WebClassNotifier | [Windows（DPAPIを含む）／Linuxのビルド・テスト](https://github.com/Cann10/WebClassNotifier/actions/runs/50243396729) |
+| mail-ledger-ios | [XCTest、シミュレータビルド、実機向けarm64の署名なしビルド](https://github.com/Cann10/mail-ledger-ios/actions/runs/50662739858) |
+| sonotoki | [lint・テスト・Webビルド](https://github.com/Cann10/sonotoki/actions/runs/50664785387) |
+
+上記5件のワークフローは確認時点で成功しています。自動テストで扱った範囲の結果であり、未検証の実機動作や実運用を保証するものではありません。
