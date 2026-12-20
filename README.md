@@ -31,6 +31,7 @@ AIが「実装できた」と報告しても、動作を確認できていない
 - 実行した条件だけを合格とし、証拠がない条件は保留。
 - Node.jsのCLIと、前後の状態遷移図を比較できるブラウザー版を用意。
 - [公式Codexの限定実証](https://github.com/Cann10/RunTheClaim/blob/main/docs/codex-pilot.md)では3/3合格。任意プロジェクト全体の自動修復を保証するものではありません。
+- [Windowsのオフライン再検証結果](https://github.com/Cann10/RunTheClaim/blob/main/docs/windows-native-smoke.md)：付属デモの動作確認と、別機能 `--connect` の未対応範囲を記録しています。
 
 ## StateInk — 状態遷移図を実行・検証する Web アプリ
 
