@@ -16,6 +16,16 @@ App Storeで累計約8,500ダウンロード（2026年12月18日時点）
 
 アプリのソースコードは非公開です。
 
+## RunTheClaim — AIの実装報告をテスト結果で照合する開発ツール
+
+[リポジトリ](https://github.com/Cann10/RunTheClaim) · [README](https://github.com/Cann10/RunTheClaim#readme)
+
+AIが「実装できた」と報告しても、動作を確認できていない条件は残ります。申告をテスト結果と照合し、合格・要確認・未確認を分けて表示するツールを作りました。Windowsでは、架空の状態遷移図を使い、Claude Codeを作成役と別セッションの検証役として接続し、修正後の結果まで照合しました。
+
+- 実行した条件だけを合格とし、証拠がない条件は保留。
+- Node.jsのCLIと、前後の状態遷移図を比較できるブラウザー版を用意。
+- 公式Codexとのライブ往復は未実証。実際の任意プロジェクト全体を自動修復する機能ではありません。
+
 ## StateInk — 状態遷移図を実行・検証する Web アプリ
 
 [デモを試す](https://state-ink.vercel.app/) · [最短操作列の実装](https://github.com/Cann10/StateInk/blob/main/src/core/counterexample.ts) · [再現・修正の画面テスト](https://github.com/Cann10/StateInk/blob/main/tests/e2e/editor.spec.ts) · [リポジトリ](https://github.com/Cann10/StateInk)
