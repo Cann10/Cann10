@@ -6,7 +6,7 @@
 
 ## SQUISH LAB — 公開・運営中の iPhone アプリ
 
-App Storeで累計約8,500ダウンロード（2026年12月18日時点）
+App Storeで累計約9,060ダウンロード（2026年12月21日時点）
 
 [交換機能の設計を図で見る](docs/squish-lab.md) · [App Store](https://apps.apple.com/us/app/squish-lab-squishy-toy-asmr/id6819909042) · [サポートページ](https://cann10.github.io/squishlab-site/)
 
