@@ -4,6 +4,10 @@
 
 代表作：[SQUISH LAB（設計解説）](docs/squish-lab.md) · [RunTheClaim（すぐ試す）](https://github.com/Cann10/RunTheClaim#すぐ試す) · [StateInk（Webデモ）](https://state-ink.vercel.app/)
 
+**[まいにちアプリ — 9本のアプリをブラウザで体験](https://mainichi-apps.n94gkg5x2s.chatgpt.site)**
+
+公開したアプリの一部機能をWeb上で試せる紹介サイトです。各アプリの体験と実際のApp Storeページをまとめています。
+
 ## SQUISH LAB — 公開・運営中の iPhone アプリ
 
 App Storeで累計約9,060ダウンロード（2026年12月21日時点）
