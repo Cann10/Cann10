@@ -2,6 +2,8 @@
 
 個人開発で、iPhone アプリの企画・実装から App Store での公開、公開後のアップデートまで取り組んでいます。
 
+代表作：[SQUISH LAB（設計解説）](docs/squish-lab.md) · [RunTheClaim（すぐ試す）](https://github.com/Cann10/RunTheClaim#すぐ試す) · [StateInk（Webデモ）](https://state-ink.vercel.app/)
+
 ## SQUISH LAB — 公開・運営中の iPhone アプリ
 
 App Storeで累計約8,500ダウンロード（2026年12月18日時点）
