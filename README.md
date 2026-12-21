@@ -2,7 +2,7 @@
 
 個人でiPhoneアプリや開発ツールを作っています。企画から実装、公開後の改善まで取り組んでいます。
 
-[まいにちアプリ](https://mainichi-apps.n94gkg5x2s.chatgpt.site)では、公開した9本のアプリをブラウザで試せます。
+[アプリ紹介ページ](https://mainichi-apps.n94gkg5x2s.chatgpt.site)では、公開した9本のアプリをブラウザで試せます。
 
 ## SQUISH LAB
 
