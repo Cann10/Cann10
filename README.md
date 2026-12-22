@@ -1,18 +1,17 @@
 # Cann10
 
-個人でiPhoneアプリや開発ツールを作っています。企画から実装、公開後の改善まで取り組んでいます。
+個人開発で、iPhoneアプリ9本の企画・実装からApp Storeでの公開、公開後のアップデートまで取り組んでいます。
 
 [アプリ紹介ページ](https://mainichi-apps.n94gkg5x2s.chatgpt.site)では、公開した9本のアプリをブラウザで試せます。
 
 ## SQUISH LAB
 
-指で押した場所がへこんで、離すとゆっくり戻るスクイーズアプリです。App Storeで公開・運営し、広告とアプリ内課金で収益化しています。
-
-累計ダウンロード：約9,060（2026年12月21日時点）
+指で押した場所がへこんで、離すとゆっくり戻るスクイーズアプリです。App Storeで公開・運営し、広告とアプリ内課金で収益化しています（App Storeで累計1万ダウンロード突破、2026年12月20日時点）。
 
 Unity 6 / C# / HLSL / Core Haptics / Cloudflare Workers
 
-[App Store](https://apps.apple.com/us/app/squish-lab-squishy-toy-asmr/id6819909042) · [交換機能の設計](docs/squish-lab.md) · [サポートページ](https://cann10.github.io/squishlab-site/)  
+[App Store](https://apps.apple.com/us/app/squish-lab-squishy-toy-asmr/id6819909042)・[交換機能の設計](docs/squish-trade-design.md)
+
 ソースコードは非公開です。
 
 ## RunTheClaim
@@ -25,12 +24,16 @@ AIの実装報告と実際のテスト結果を照合し、確認できたこと
 
 授業で描いた状態遷移図を手で追うのが大変だったことから、図を動かして不具合を探せるWebアプリを作りました。幅優先探索で問題までの最短操作列を求めます。
 
-[Webデモ](https://state-ink.vercel.app/) · [リポジトリ](https://github.com/Cann10/StateInk)
+[リポジトリ](https://github.com/Cann10/StateInk)
 
-## その他の制作物
+## sonotoki
 
-- [WebClassNotifier](https://github.com/Cann10/WebClassNotifier) — WebClassの更新をWindowsとDiscordに通知
-- [mail-ledger-ios](https://github.com/Cann10/mail-ledger-ios) — Gmail連携の家計記録サンプル
-- [sonotoki](https://github.com/Cann10/sonotoki) — 状況に応じたメモ表示のプロトタイプ
+iPhoneの写真と位置情報から、撮影した日・場所・移動を時系列に整理して振り返れるアプリです。
 
-[テスト・検証記録](docs/verification.md)
+[リポジトリ](https://github.com/Cann10/sonotoki)
+
+## mail-ledger-ios
+
+GmailやMicrosoftのメールを端末上で読み取り、領収書や請求に関する情報を整理するiOSアプリです。
+
+[リポジトリ](https://github.com/Cann10/mail-ledger-ios)
