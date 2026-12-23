@@ -10,7 +10,7 @@
 
 Unity 6 / C# / HLSL / Core Haptics / Cloudflare Workers
 
-[App Store](https://apps.apple.com/us/app/squish-lab-squishy-toy-asmr/id6819909042)・[交換機能の設計](docs/squish-trade-design.md)
+[App Store](https://apps.apple.com/us/app/squish-lab-squishy-toy-asmr/id6819909042)・[交換機能の設計](docs/squish-lab.md)
 
 ソースコードは非公開です。
 
